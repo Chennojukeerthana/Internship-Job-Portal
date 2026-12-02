@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InternHub — Find Your Next Internship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <div id="home-page">
+      <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="logo-link">
+          <span class="logo-mark">IH</span>
+          <span class="logo-text">InternHub</span>
+        </a>
+        <nav class="main-nav">
+          <a href="/" class="nav-link active">Home</a>
+          <a href="#featured" class="nav-link">Internships</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Find the internship that <span class="accent">starts your career</span></h1>
+          <p class="hero-sub">
+            Discover hand-picked internship opportunities for developers,
+            designers, and tech enthusiasts — all in one place.
+          </p>
+          <form class="search-form" id="search-form">
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Search by role, company, or location..."
+              aria-label="Search internships"
+            />
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="featured" class="featured">
+        <div class="container">
+          <h2>Featured Internships</h2>
+          <p class="section-sub">A few of the latest opportunities on InternHub.</p>
+          <div id="featured-list" class="card-grid"></div>
+          <p id="no-results" class="no-results" hidden>
+            No internships match your search. Try a different keyword.
+          </p>
+        </div>
+      </section>
+    </main>
+    </div>
+
+    <section id="internship-detail" class="detail-view container" hidden></section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 InternHub. Built as a Full Stack Development internship project.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
